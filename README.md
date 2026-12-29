@@ -43,7 +43,7 @@ tools/
   gen_site.py           # HTML·sitemap·robots·ads.txt·_headers·favicon 생성
   gen_og.py             # og-image.png (1200×630) 생성
 tests/
-  test_logic.py         # 데이터·템플릿·조립 로직 단위 테스트 (1114 checks)
+  test_logic.py         # 데이터·템플릿·조립 로직 단위 테스트 (1176 checks · 반말/존댓말 혼용·끝문장 중복·조사·채널 불일치 포함)
   test_ui.py            # Playwright 렌더링·복사·검색·체크리스트·반응형 (186 checks)
   result_logic.json · result_ui.json
 ```

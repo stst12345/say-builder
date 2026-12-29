@@ -32,19 +32,19 @@
 
   function compose(layout, parts) {
     if (layout === "letter") {
-      return [parts.greet, parts.core, parts.detail, parts.closer, parts.sign]
+      return [parts.greet, parts.core, parts.detail, parts.extra, parts.closer, parts.sign]
         .filter(Boolean)
         .join("\n\n");
     }
     if (layout === "script") {
-      return [parts.greet, parts.core, parts.detail, parts.closer]
+      return [parts.greet, parts.core, parts.detail, parts.extra, parts.closer]
         .filter(Boolean)
         .join(" ");
     }
     // message (sms / dm)
     var lines = [];
     lines.push([parts.greet, parts.core].filter(Boolean).join(" "));
-    var second = [parts.detail, parts.closer].filter(Boolean).join(" ");
+    var second = [parts.detail, parts.extra, parts.closer].filter(Boolean).join(" ");
     if (second) lines.push(second);
     if (parts.sign) lines.push(parts.sign);
     return lines.join("\n");
@@ -67,23 +67,27 @@
     var channelId = data.channelOrder.indexOf(opts.channel) >= 0 ? opts.channel : data.channelOrder[0];
     var ch = page.channels[channelId];
     var common = data.channelCommon[channelId];
-    var signDef = ch.sign || data.signDefault[channelId];
+    var casualTones = page.casualTones || [];
+    var isCasual = casualTones.indexOf(tone) >= 0;
+    var signDef = isCasual ? data.signCasual[channelId] : data.signDefault[channelId];
+    var greetSet = (!isCasual && ch.greetFormal) ? ch.greetFormal : ch.greet;
 
     var svc = clean(opts.svc);
     var detail = clean(opts.detail);
     var me = clean(opts.me);
 
-    var greet = fillTokens(svc ? ch.greet[0] : ch.greet[1], { svc: svc });
+    var greet = fillTokens(svc ? greetSet[0] : greetSet[1], { svc: svc });
     var detailSentence = detail ? page.detailLabel + ": " + stripEndDot(detail) + "." : "";
-    var closer = common.close[tone];
+    var closer = ((page.closes || {})[channelId] || {})[tone] || "";
     var signText = me ? fillTokens(signDef.with || "", { me: me }) : (signDef.without || "");
     var subject = channelId === "email" ? "[" + (svc || page.emailTag) + "] " + sit.subject : "";
 
     var core = sit.core[tone];
+    // 기본 = core.main + closer / 짧게 = core.short (마무리 문장 없음) / 한 번 더 확인 = core.main + core.addon
     var defs = [
-      { key: "main", name: "기본", text: core.main },
-      { key: "short", name: "짧게", text: core.short },
-      { key: "addon", name: "한 번 더 확인", text: core.main + " " + core.addon }
+      { key: "main", name: "기본", text: core.main, extra: "", closer: closer },
+      { key: "short", name: "짧게", text: core.short, extra: "", closer: "" },
+      { key: "addon", name: "한 번 더 확인", text: core.main, extra: core.addon, closer: "" }
     ];
 
     var variants = defs.map(function (d) {
@@ -91,7 +95,8 @@
         greet: greet,
         core: d.text,
         detail: detailSentence,
-        closer: closer,
+        extra: d.extra,
+        closer: d.closer,
         sign: signText
       });
       return {

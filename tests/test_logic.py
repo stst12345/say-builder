@@ -78,6 +78,90 @@ def extract_jsonlds(html):
 
 
 # ---------------------------------------------------------------------------
+# 문장 품질 검사 도우미 (반말·존댓말 혼용 / 끝문장 중복 / 조사 / 채널 불일치)
+# ---------------------------------------------------------------------------
+POLITE_END = re.compile(r"(니다|습니다|합니다|입니다|됩니다|랍니다|립니다|드립니다|바랍니다|십시오|세요|요|죠)$")
+CASUAL_END = re.compile(r"(야|해|어|줘|게|자|네|래|데|대|나|지|든|워|돼|봐|까|함|아)$")
+NEUTRAL_GREETS = {"안녕하세요.", "여보세요.", "안녕!"}
+# personal-polite의 '정중하게/단호하게'는 가까운 지인에게 보내는 반말 톤
+CASUAL_PAGE_TONES = {("personal-polite", "polite"), ("personal-polite", "firm")}
+
+
+def split_sentences(body):
+    out = []
+    for line in body.split("\n"):
+        line = line.strip()
+        if not line:
+            continue
+        for s in re.split(r"(?<=[.!?])\s+", line):
+            s = s.strip()
+            if s:
+                out.append(s)
+    return out
+
+
+def sentence_register(s):
+    """문장 하나의 말투: polite(존댓말) / casual(반말) / other(서명·라벨 등)"""
+    if not s or s[-1] not in ".!?":
+        return "other"
+    t = s[:-1].strip()
+    if POLITE_END.search(t):
+        return "polite"
+    if CASUAL_END.search(t):
+        return "casual"
+    return "other"
+
+
+def last_sentence(body):
+    """본문의 끝문장 (서명 줄 '- 홍길동' / '홍길동 드림' 처럼 마침표가 없는 줄은 제외)"""
+    lines = [l.strip() for l in body.split("\n") if l.strip()]
+    for line in reversed(lines):
+        if line[-1] in ".!?":
+            ss = [x.strip() for x in re.split(r"(?<=[.!?])\s+", line) if x.strip()]
+            if ss:
+                return ss[-1]
+    return lines[-1] if lines else ""
+
+
+def batchim(ch):
+    o = ord(ch)
+    if 0xAC00 <= o <= 0xD7A3:
+        return (o - 0xAC00) % 28 != 0
+    return None
+
+
+def josa_issues(text):
+    """을/를 · 로/으로 조사 앞뒤 받침 불일치를 찾는다 (예: '결제 정보는 제가 맞습니다' 같은 조사 오류)."""
+    bad = []
+    for tok in re.findall(r"[가-힣]+", text):
+        if len(tok) < 2:
+            continue
+        if tok.endswith("을") or tok.endswith("를"):
+            w = tok[:-1]
+            b = batchim(w[-1])
+            if b is not None and b != (tok[-1] == "을"):
+                bad.append(tok)
+        elif tok.endswith("으로") or (tok.endswith("로") and len(tok) >= 3):
+            w = tok[:-2] if tok.endswith("으로") else tok[:-1]
+            last = w[-1]
+            b = batchim(last)
+            if b is not None:
+                is_rieul = (ord(last) - 0xAC00) % 28 == 8
+                need_euro = b and not is_rieul
+                if need_euro != tok.endswith("으로"):
+                    bad.append(tok)
+    return bad
+
+
+CHANNEL_FORBIDDEN = {
+    "email": ("문자", "DM", "전화", "통화", "카톡"),
+    "sms": ("이메일", "메일", "서면", "전화", "통화"),
+    "call": ("이메일", "메일", "서면", "문자", "DM"),
+    "dm": ("이메일", "메일", "서면", "전화", "통화", "문자"),
+}
+
+
+# ---------------------------------------------------------------------------
 def static_checks():
     print("== 정적 검증 ==")
     for key, path in PAGES.items():
@@ -131,6 +215,16 @@ def static_checks():
     for t in ("상황 검색", "자주 찾는 문장 바로 복사", "자주 묻는 질문"):
         check(t in home_html, f"home 섹션: {t}")
     check(home_html.count("<details") >= 5, "home FAQ 5개 이상")
+    qtexts = [q["text"] for q in hdata["quick"]]
+    check(len(set(qtexts)) == len(qtexts), "home 빠른 문장 중복 없음")
+    q_bad = []
+    for q in hdata["quick"]:
+        regs = {sentence_register(s) for s in split_sentences(q["text"])} - {"other"}
+        if len(regs) > 1:
+            q_bad.append((q["text"][:30], sorted(regs)))
+        if re.search(r"[.,!?]{2,}|\s+[.,!?]|  ", q["text"]) or josa_issues(q["text"]):
+            q_bad.append((q["text"][:30], "punct/josa"))
+    check(not q_bad, f"home 빠른 문장 반말·존댓말 혼용/문장부호/조사 정상 (bad={q_bad[:1]})")
 
     # 빌더 페이지 데이터
     for key in BUILDER_PAGES:
@@ -164,6 +258,31 @@ def static_checks():
             check(bool(ch) and len(ch["greet"]) == 2 and all(ch["greet"]), f"{key}: channel {cid} greet 2종")
             check(bool(ch["hint"]) and bool(ch["label"]), f"{key}: channel {cid} hint/label")
         check(len(d.get("page", {}).get("situations", [])) == len(sit_ids), f"{key}: 데이터 일관성")
+
+        # 채널별 인사·마무리 문장에 다른 채널 단어가 섞이지 않는지 (예: DM인데 '메일 드립니다')
+        ch_bad = []
+        tpl_all = []
+        for cid in ("email", "sms", "call", "dm"):
+            chd = page["channels"][cid]
+            ch_tpls = list(chd["greet"]) + list(chd.get("greetFormal", []))
+            ch_tpls += list((d["page"].get("closes") or {}).get(cid, {}).values())
+            tpl_all += ch_tpls
+            for tpl in ch_tpls:
+                for w in CHANNEL_FORBIDDEN[cid]:
+                    if w in tpl:
+                        ch_bad.append((cid, w, tpl[:40]))
+        check(not ch_bad, f"{key}: 채널 불일치 문구 없음 (bad={ch_bad[:1]})")
+        # 모든 문장 템플릿
+        for s in page["situations"]:
+            for tone in ("polite", "firm", "formal"):
+                tpl_all += list(s["core"][tone].values())
+        # 입력값 자리표시자({svc}) 뒤에 조사를 바로 붙이면 받침에 따라 틀린다 (예: 민수아) → 금지
+        place_bad = [t for t in tpl_all if re.search(r"\{svc\}[이가은는을를아야도]", t)]
+        check(not place_bad, f"{key}: 입력값 뒤 조사 직접 결합 없음 (bad={place_bad[:1]})")
+        tpl_josa = [t for t in tpl_all if josa_issues(t)]
+        check(not tpl_josa, f"{key}: 템플릿 조사(을/를·로/으로) 맞음 (bad={tpl_josa[:1]})")
+        tpl_punct = [t for t in tpl_all if re.search(r"[.,!?]{2,}|\s+[.,!?]|  ", t)]
+        check(not tpl_punct, f"{key}: 템플릿 중복 문장부호·이중 공백 없음 (bad={tpl_punct[:1]})")
 
         html = get_html(PAGES[key])
         faq_section = html.split('<div class="faq">')[-1].split('<h2 class="sec-title">참고 제도')[0] if '<div class="faq">' in html else ""
@@ -217,7 +336,7 @@ def logic_checks(port: int):
                 bad = []
                 for r in rows:
                     body = r["body"]
-                    if not (25 <= len(body) <= 700):
+                    if not (15 <= len(body) <= 700):
                         bad.append((r, "len"))
                     for pat in BAD_PATTERNS:
                         if pat in body:
@@ -232,6 +351,28 @@ def logic_checks(port: int):
                     elif r["subject"] != "":
                         bad.append((r, "subject-non-email"))
                 check(not bad, f"{key}/{cname}: {len(rows)}개 문장 형식 정상 (bad={len(bad)} {bad[:1]})")
+
+                # ① 반말/존댓말 혼용 금지: 페이지·톤별 말투를 끝까지 유지
+                reg_bad = []
+                for r in rows:
+                    expected = "casual" if (key, r["tone"]) in CASUAL_PAGE_TONES else "polite"
+                    for sent in split_sentences(r["body"]):
+                        if sent in NEUTRAL_GREETS:
+                            continue
+                        reg = sentence_register(sent)
+                        if reg != "other" and reg != expected:
+                            reg_bad.append((r["situation"], r["tone"], r["channel"], r["key"], expected, reg, sent[:40]))
+                check(not reg_bad, f"{key}/{cname}: 반말·존댓말 혼용 없음 (bad={len(reg_bad)} {reg_bad[:1]})")
+
+                # ③ 중복 문장부호·이중 공백·조사
+                punct_bad = [r for r in rows if re.search(r"[.,!?]{2,}|\s+[.,!?]|  ", r["body"])]
+                josa_bad = []
+                for r in rows:
+                    ji = josa_issues(r["body"])
+                    if ji:
+                        josa_bad.append((r["situation"], r["tone"], r["channel"], r["key"], ji[:2]))
+                check(not punct_bad, f"{key}/{cname}: 중복 문장부호·이중 공백 없음 (bad={len(punct_bad)})")
+                check(not josa_bad, f"{key}/{cname}: 조사(을/를·로/으로) 맞음 (bad={len(josa_bad)} {josa_bad[:1]})")
 
                 # 채워진 입력 반영
                 if cname == "filled":
@@ -272,6 +413,26 @@ def logic_checks(port: int):
                 check(dup_key == 0, f"{key}/{cname}: 한 조합 안 3안 서로 다름 (dup={dup_key})")
                 check(dup_tone == 0, f"{key}/{cname}: 톤 3종 문장 서로 다름 (dup={dup_tone})")
                 check(dup_ch == 0, f"{key}/{cname}: 채널 4종 문장 서로 다름 (dup={dup_ch})")
+
+            # ② 동일 상황·톤·채널의 변형 3안 끝문장이 서로 겹치지 않음 + 길이·호흡 구분
+            end_bad = []
+            len_bad = []
+            idx = {(r["situation"], r["tone"], r["channel"], r["key"]): r for r in got["minimal"]}
+            sit_ids = [s["id"] for s in data["page"]["situations"]]
+            for cname in got:
+                idx = {(r["situation"], r["tone"], r["channel"], r["key"]): r for r in got[cname]}
+                for s in sit_ids:
+                    for tone in ("polite", "firm", "formal"):
+                        for ch in ("email", "sms", "call", "dm"):
+                            bodies = {k: idx[(s, tone, ch, k)]["body"] for k in ("main", "short", "addon")}
+                            lasts = {k: last_sentence(b) for k, b in bodies.items()}
+                            if len(set(lasts.values())) != 3:
+                                end_bad.append((cname, s, tone, ch, lasts))
+                            lens = {k: len(b) for k, b in bodies.items()}
+                            if not (lens["short"] < lens["main"] and lens["short"] < lens["addon"] and lens["main"] != lens["addon"]):
+                                len_bad.append((cname, s, tone, ch, lens))
+            check(not end_bad, f"{key}: 변형 3안 끝문장 중복 없음 (bad={len(end_bad)} {end_bad[:1]})")
+            check(not len_bad, f"{key}: 변형 3안 길이 구분(짧게<기본·확인, 기본≠확인) (bad={len(len_bad)} {len_bad[:1]})")
 
             # 공식·서면 톤은 격식 표지가 있는지 (페이지 공통 표현 확인)
             rows = got["minimal"]

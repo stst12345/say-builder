@@ -20,7 +20,7 @@ sys.path.insert(0, HERE)
 import content as C  # noqa: E402
 
 DOMAIN = C.SITE["domain"]
-VER = "20261229a"
+VER = "20261229b"
 
 
 def e(s: str) -> str:
@@ -182,12 +182,15 @@ def builder_data(page):
         "channelOrder": C.CHANNEL_ORDER,
         "channelCommon": C.CHANNEL_COMMON,
         "signDefault": C.SIGN_DEFAULT,
+        "signCasual": C.SIGN_CASUAL,
         "page": {
             "id": page["id"],
             "emailTag": page["emailTag"],
             "detailLabel": page["detailLabel"],
             "channels": page["channels"],
             "situations": page["situations"],
+            "closes": C.CLOSES.get(page["id"], {}),
+            "casualTones": C.CASUAL_TONES.get(page["id"], []),
         },
     }
 

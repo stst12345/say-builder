@@ -1,5 +1,5 @@
 {
- "pass": 1114,
+ "pass": 1176,
  "fail": 0,
  "fails": [],
  "checks": [
@@ -509,6 +509,14 @@
   },
   {
    "ok": true,
+   "msg": "home 빠른 문장 중복 없음"
+  },
+  {
+   "ok": true,
+   "msg": "home 빠른 문장 반말·존댓말 혼용/문장부호/조사 정상 (bad=[])"
+  },
+  {
+   "ok": true,
    "msg": "subscription-refund: kind builder"
   },
   {
@@ -597,7 +605,7 @@
   },
   {
    "ok": true,
-   "msg": "subscription-refund/free-trial/firm/addon: 길이 61"
+   "msg": "subscription-refund/free-trial/firm/addon: 길이 55"
   },
   {
    "ok": true,
@@ -1453,6 +1461,22 @@
   },
   {
    "ok": true,
+   "msg": "subscription-refund: 채널 불일치 문구 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 입력값 뒤 조사 직접 결합 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 템플릿 조사(을/를·로/으로) 맞음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 템플릿 중복 문장부호·이중 공백 없음 (bad=[])"
+  },
+  {
+   "ok": true,
    "msg": "subscription-refund: FAQ 5개 이상"
   },
   {
@@ -1817,7 +1841,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/phone/polite/addon: 길이 42"
+   "msg": "spam-refusal/phone/polite/addon: 길이 43"
   },
   {
    "ok": true,
@@ -1849,7 +1873,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/phone/firm/short: 길이 27"
+   "msg": "spam-refusal/phone/firm/short: 길이 26"
   },
   {
    "ok": true,
@@ -1881,7 +1905,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/phone/formal/main: 길이 118"
+   "msg": "spam-refusal/phone/formal/main: 길이 119"
   },
   {
    "ok": true,
@@ -1941,7 +1965,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/dm/polite/main: 길이 56"
+   "msg": "spam-refusal/dm/polite/main: 길이 57"
   },
   {
    "ok": true,
@@ -1953,7 +1977,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/dm/polite/short: 길이 31"
+   "msg": "spam-refusal/dm/polite/short: 길이 32"
   },
   {
    "ok": true,
@@ -1965,7 +1989,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/dm/polite/addon: 길이 34"
+   "msg": "spam-refusal/dm/polite/addon: 길이 27"
   },
   {
    "ok": true,
@@ -2133,7 +2157,7 @@
   },
   {
    "ok": true,
-   "msg": "spam-refusal/kakao/firm/main: 길이 47"
+   "msg": "spam-refusal/kakao/firm/main: 길이 50"
   },
   {
    "ok": true,
@@ -2273,6 +2297,22 @@
   },
   {
    "ok": true,
+   "msg": "spam-refusal: 채널 불일치 문구 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 입력값 뒤 조사 직접 결합 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 템플릿 조사(을/를·로/으로) 맞음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 템플릿 중복 문장부호·이중 공백 없음 (bad=[])"
+  },
+  {
+   "ok": true,
    "msg": "spam-refusal: FAQ 5개 이상"
   },
   {
@@ -2317,7 +2357,7 @@
   },
   {
    "ok": true,
-   "msg": "work-schedule/meeting/polite/main: 길이 58"
+   "msg": "work-schedule/meeting/polite/main: 길이 59"
   },
   {
    "ok": true,
@@ -2341,7 +2381,7 @@
   },
   {
    "ok": true,
-   "msg": "work-schedule/meeting/polite/addon: 길이 60"
+   "msg": "work-schedule/meeting/polite/addon: 길이 61"
   },
   {
    "ok": true,
@@ -2405,7 +2445,7 @@
   },
   {
    "ok": true,
-   "msg": "work-schedule/meeting/formal/main: 길이 58"
+   "msg": "work-schedule/meeting/formal/main: 길이 57"
   },
   {
    "ok": true,
@@ -3093,6 +3133,22 @@
   },
   {
    "ok": true,
+   "msg": "work-schedule: 채널 불일치 문구 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 입력값 뒤 조사 직접 결합 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 템플릿 조사(을/를·로/으로) 맞음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 템플릿 중복 문장부호·이중 공백 없음 (bad=[])"
+  },
+  {
+   "ok": true,
    "msg": "work-schedule: FAQ 5개 이상"
   },
   {
@@ -3285,7 +3341,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/favor/polite/main: 길이 43"
+   "msg": "personal-polite/favor/polite/main: 길이 36"
   },
   {
    "ok": true,
@@ -3297,7 +3353,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/favor/polite/short: 길이 20"
+   "msg": "personal-polite/favor/polite/short: 길이 19"
   },
   {
    "ok": true,
@@ -3309,7 +3365,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/favor/polite/addon: 길이 44"
+   "msg": "personal-polite/favor/polite/addon: 길이 45"
   },
   {
    "ok": true,
@@ -3433,7 +3489,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/money/polite/main: 길이 52"
+   "msg": "personal-polite/money/polite/main: 길이 39"
   },
   {
    "ok": true,
@@ -3501,7 +3557,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/money/firm/addon: 길이 39"
+   "msg": "personal-polite/money/firm/addon: 길이 40"
   },
   {
    "ok": true,
@@ -3693,7 +3749,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/sales/formal/addon: 길이 33"
+   "msg": "personal-polite/sales/formal/addon: 길이 31"
   },
   {
    "ok": true,
@@ -3729,7 +3785,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/polite/main: 길이 57"
+   "msg": "personal-polite/match/polite/main: 길이 51"
   },
   {
    "ok": true,
@@ -3741,7 +3797,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/polite/short: 길이 27"
+   "msg": "personal-polite/match/polite/short: 길이 25"
   },
   {
    "ok": true,
@@ -3753,7 +3809,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/polite/addon: 길이 41"
+   "msg": "personal-polite/match/polite/addon: 길이 39"
   },
   {
    "ok": true,
@@ -3773,7 +3829,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/firm/main: 길이 43"
+   "msg": "personal-polite/match/firm/main: 길이 36"
   },
   {
    "ok": true,
@@ -3785,7 +3841,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/firm/short: 길이 26"
+   "msg": "personal-polite/match/firm/short: 길이 21"
   },
   {
    "ok": true,
@@ -3797,7 +3853,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/firm/addon: 길이 38"
+   "msg": "personal-polite/match/firm/addon: 길이 34"
   },
   {
    "ok": true,
@@ -3841,7 +3897,7 @@
   },
   {
    "ok": true,
-   "msg": "personal-polite/match/formal/addon: 길이 26"
+   "msg": "personal-polite/match/formal/addon: 길이 38"
   },
   {
    "ok": true,
@@ -3913,6 +3969,22 @@
   },
   {
    "ok": true,
+   "msg": "personal-polite: 채널 불일치 문구 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 입력값 뒤 조사 직접 결합 없음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 템플릿 조사(을/를·로/으로) 맞음 (bad=[])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 템플릿 중복 문장부호·이중 공백 없음 (bad=[])"
+  },
+  {
+   "ok": true,
    "msg": "personal-polite: FAQ 5개 이상"
   },
   {
@@ -3973,6 +4045,18 @@
   },
   {
    "ok": true,
+   "msg": "subscription-refund/filled: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 조사(을/를·로/으로) 맞음 (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "subscription-refund: svc 이름 문장에 반영(['email', 'sms', 'call', 'dm'])"
   },
   {
@@ -4005,6 +4089,18 @@
   },
   {
    "ok": true,
+   "msg": "subscription-refund/minimal: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 조사(을/를·로/으로) 맞음 (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "subscription-refund: 입력 없으면 '결제 내역:' 문장 없음"
   },
   {
@@ -4034,6 +4130,18 @@
   {
    "ok": true,
    "msg": "subscription-refund/detail_only: 216개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4081,6 +4189,14 @@
   },
   {
    "ok": true,
+   "msg": "subscription-refund: 변형 3안 끝문장 중복 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 변형 3안 길이 구분(짧게<기본·확인, 기본≠확인) (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "subscription-refund: 공식·서면 문장 격식 확인"
   },
   {
@@ -4094,6 +4210,18 @@
   {
    "ok": true,
    "msg": "spam-refusal/filled: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4129,6 +4257,18 @@
   },
   {
    "ok": true,
+   "msg": "spam-refusal/minimal: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 조사(을/를·로/으로) 맞음 (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "spam-refusal: 입력 없으면 '결제 내역:' 문장 없음"
   },
   {
@@ -4158,6 +4298,18 @@
   {
    "ok": true,
    "msg": "spam-refusal/detail_only: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4205,6 +4357,14 @@
   },
   {
    "ok": true,
+   "msg": "spam-refusal: 변형 3안 끝문장 중복 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 변형 3안 길이 구분(짧게<기본·확인, 기본≠확인) (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "spam-refusal: 공식·서면 문장 격식 확인"
   },
   {
@@ -4218,6 +4378,18 @@
   {
    "ok": true,
    "msg": "work-schedule/filled: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4253,6 +4425,18 @@
   },
   {
    "ok": true,
+   "msg": "work-schedule/minimal: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 조사(을/를·로/으로) 맞음 (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "work-schedule: 입력 없으면 '결제 내역:' 문장 없음"
   },
   {
@@ -4282,6 +4466,18 @@
   {
    "ok": true,
    "msg": "work-schedule/detail_only: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4329,6 +4525,14 @@
   },
   {
    "ok": true,
+   "msg": "work-schedule: 변형 3안 끝문장 중복 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 변형 3안 길이 구분(짧게<기본·확인, 기본≠확인) (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "work-schedule: 공식·서면 문장 격식 확인"
   },
   {
@@ -4342,6 +4546,18 @@
   {
    "ok": true,
    "msg": "personal-polite/filled: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4377,6 +4593,18 @@
   },
   {
    "ok": true,
+   "msg": "personal-polite/minimal: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 조사(을/를·로/으로) 맞음 (bad=0 [])"
+  },
+  {
+   "ok": true,
    "msg": "personal-polite: 입력 없으면 '결제 내역:' 문장 없음"
   },
   {
@@ -4406,6 +4634,18 @@
   {
    "ok": true,
    "msg": "personal-polite/detail_only: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 반말·존댓말 혼용 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 중복 문장부호·이중 공백 없음 (bad=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 조사(을/를·로/으로) 맞음 (bad=0 [])"
   },
   {
    "ok": true,
@@ -4450,6 +4690,14 @@
   {
    "ok": true,
    "msg": "personal-polite/detail_only: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 변형 3안 끝문장 중복 없음 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 변형 3안 길이 구분(짧게<기본·확인, 기본≠확인) (bad=0 [])"
   },
   {
    "ok": true,
