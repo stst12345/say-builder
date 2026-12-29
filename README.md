@@ -4,9 +4,11 @@
 해지·거절 문장 3안을 만들어 주는 **100% 정적·무서버** 웹사이트입니다.
 입력값은 서버로 전송·저장되지 않으며 모든 조립은 브라우저 안에서 이뤄집니다.
 
-- 라이브: https://say.1yeol.com
-- 저장소: https://github.com/stst12345/say-builder
-- 호스팅: Cloudflare Pages (`say-builder`, Git 연결, 빌드 명령 없음, 출력 디렉터리 `public`)
+- 라이브: https://say.1yeol.com (HTTP 200 · 2026-12-29 배포)
+- 저장소: https://github.com/stst12345/say-builder (public · main)
+- 호스팅: Cloudflare Pages `say-builder` (Git 연결, 빌드 명령 없음, 출력 디렉터리 `public`)
+- 배포 기록: `work/deploy-log-2026-12-29-say-1yeol.md` · 라이브 검증 `work/say-1yeol-deploy/live_check.py`
+- Search Console: `https://say.1yeol.com/sitemap.xml` 제출 성공(발견 6 URL) · `/` , `/cancel/subscription-refund/` , `/cancel/spam-refusal/` 색인 생성 요청 접수(2026-12-29)
 
 ## 페이지 구성 (SEO 고정 URL)
 
