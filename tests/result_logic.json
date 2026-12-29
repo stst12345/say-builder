@@ -1,0 +1,4463 @@
+{
+ "pass": 1114,
+ "fail": 0,
+ "fails": [],
+ "checks": [
+  {
+   "ok": true,
+   "msg": "home: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "home: canonical"
+  },
+  {
+   "ok": true,
+   "msg": "home: og:image"
+  },
+  {
+   "ok": true,
+   "msg": "home: description"
+  },
+  {
+   "ok": true,
+   "msg": "home: adsense loader"
+  },
+  {
+   "ok": true,
+   "msg": "home: ca-pub 반영"
+  },
+  {
+   "ok": true,
+   "msg": "home: JSON-LD FAQ+Breadcrumb (['BreadcrumbList', 'FAQPage', 'WebApplication'])"
+  },
+  {
+   "ok": true,
+   "msg": "home: adsbygoogle ins 3개"
+  },
+  {
+   "ok": true,
+   "msg": "home: 슬롯 2395296563"
+  },
+  {
+   "ok": true,
+   "msg": "home: 슬롯 3712035639"
+  },
+  {
+   "ok": true,
+   "msg": "home: 슬롯 5951398197"
+  },
+  {
+   "ok": true,
+   "msg": "home: 내부링크 /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "home: 내부링크 /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "home: 내부링크 /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "home: 내부링크 /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "home: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "home: hub 링크"
+  },
+  {
+   "ok": true,
+   "msg": "home: lang/viewport"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: canonical"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: og:image"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: description"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: adsense loader"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: ca-pub 반영"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: JSON-LD 3종 (['BreadcrumbList', 'FAQPage', 'WebApplication'])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: adsbygoogle ins 3개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 슬롯 2395296563"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 슬롯 3712035639"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 슬롯 5951398197"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 내부링크 /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 내부링크 /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 내부링크 /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 내부링크 /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: hub 링크"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: lang/viewport"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: canonical"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: og:image"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: description"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: adsense loader"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: ca-pub 반영"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: JSON-LD 3종 (['BreadcrumbList', 'FAQPage', 'WebApplication'])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: adsbygoogle ins 3개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 슬롯 2395296563"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 슬롯 3712035639"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 슬롯 5951398197"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 내부링크 /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 내부링크 /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 내부링크 /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 내부링크 /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: hub 링크"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: lang/viewport"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: canonical"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: og:image"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: description"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: adsense loader"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: ca-pub 반영"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: JSON-LD 3종 (['BreadcrumbList', 'FAQPage', 'WebApplication'])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: adsbygoogle ins 3개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 슬롯 2395296563"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 슬롯 3712035639"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 슬롯 5951398197"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 내부링크 /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 내부링크 /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 내부링크 /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 내부링크 /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: hub 링크"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: lang/viewport"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: canonical"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: og:image"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: description"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: adsense loader"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: ca-pub 반영"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: JSON-LD 3종 (['BreadcrumbList', 'FAQPage', 'WebApplication'])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: adsbygoogle ins 3개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 슬롯 2395296563"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 슬롯 3712035639"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 슬롯 5951398197"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 내부링크 /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 내부링크 /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 내부링크 /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 내부링크 /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: hub 링크"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: lang/viewport"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: canonical"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: og:image"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: description"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: adsense loader"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: ca-pub 반영"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: JSON-LD FAQ+Breadcrumb (['BreadcrumbList', 'FAQPage', 'WebPage'])"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 하단 광고 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 하단 멀티플렉스 슬롯"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 내부링크 /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 내부링크 /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 내부링크 /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 내부링크 /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: hub 링크"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: lang/viewport"
+  },
+  {
+   "ok": true,
+   "msg": "ads.txt 정확"
+  },
+  {
+   "ok": true,
+   "msg": "robots.txt"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap: /"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap: /cancel/subscription-refund/"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap: /cancel/spam-refusal/"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap: /refusal/work-schedule/"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap: /refusal/personal-polite/"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap: /privacy/"
+  },
+  {
+   "ok": true,
+   "msg": "sitemap lastmod"
+  },
+  {
+   "ok": true,
+   "msg": "og-image.png 존재"
+  },
+  {
+   "ok": true,
+   "msg": "favicon.svg 존재"
+  },
+  {
+   "ok": true,
+   "msg": "_headers 보안 헤더"
+  },
+  {
+   "ok": true,
+   "msg": "home data kind"
+  },
+  {
+   "ok": true,
+   "msg": "home 카테고리 4개"
+  },
+  {
+   "ok": true,
+   "msg": "home 빠른 문장 12개 (≥8)"
+  },
+  {
+   "ok": true,
+   "msg": "home 검색 인덱스 21개 (≥20)"
+  },
+  {
+   "ok": true,
+   "msg": "home 섹션: 상황 검색"
+  },
+  {
+   "ok": true,
+   "msg": "home 섹션: 자주 찾는 문장 바로 복사"
+  },
+  {
+   "ok": true,
+   "msg": "home 섹션: 자주 묻는 질문"
+  },
+  {
+   "ok": true,
+   "msg": "home FAQ 5개 이상"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: kind builder"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 톤 3단계 라벨"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 채널 4종"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 상황 6개 (≥5)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 상황 id 중복 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/main: 길이 78"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/short: 길이 43"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/addon: 길이 62"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/main: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/short: 길이 39"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/addon: 길이 61"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/main: 길이 99"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/short: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/addon: 길이 69"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial: desc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/free-trial: subject"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/main: 길이 62"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/short: 길이 39"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/addon: 길이 56"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/main: 길이 61"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/short: 길이 31"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/addon: 길이 46"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/main: 길이 77"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/short: 길이 44"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/addon: 길이 66"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub: desc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/cancel-sub: subject"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/main: 길이 69"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/short: 길이 44"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/addon: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/main: 길이 47"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/short: 길이 33"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/main: 길이 95"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/short: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/addon: 길이 86"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7: desc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/withdraw-7: subject"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/main: 길이 69"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/short: 길이 39"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/addon: 길이 57"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/main: 길이 61"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/short: 길이 38"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/addon: 길이 60"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/main: 길이 86"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/short: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/addon: 길이 46"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused: desc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/unused: subject"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/main: 길이 54"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/short: 길이 34"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/main: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/short: 길이 32"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/addon: 길이 61"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/main: 길이 61"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/short: 길이 46"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/addon: 길이 50"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double: desc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/double: subject"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/main: 길이 81"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/short: 길이 41"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/addon: 길이 49"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/main: 길이 86"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/short: 길이 37"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/addon: 길이 59"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/main: 길이 99"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/short: 길이 47"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/addon: 길이 53"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up: desc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/price-up: subject"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel email greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel email hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel sms greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel sms hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel call greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel call hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel dm greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: channel dm hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 데이터 일관성"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: FAQ 5개 이상"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 상황별 주의사항 카드 = 상황 수"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 면책 문구"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 법령 안내 포함"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 빌더 DOM"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 입력 autocomplete off"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: kind builder"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 톤 3단계 라벨"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 채널 4종"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 상황 5개 (≥5)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 상황 id 중복 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/main: 길이 38"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/short: 길이 18"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/addon: 길이 53"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/main: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/short: 길이 26"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/addon: 길이 60"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/main: 길이 92"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/short: 길이 54"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/addon: 길이 64"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms: desc"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/sms: subject"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/main: 길이 63"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/short: 길이 35"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/addon: 길이 63"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/main: 길이 56"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/short: 길이 28"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/addon: 길이 47"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/main: 길이 117"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/short: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email: desc"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/email: subject"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/main: 길이 49"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/short: 길이 31"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/addon: 길이 42"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/main: 길이 45"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/short: 길이 27"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/addon: 길이 60"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/main: 길이 118"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/short: 길이 40"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/addon: 길이 53"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone: desc"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/phone: subject"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/main: 길이 56"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/short: 길이 31"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/addon: 길이 34"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/main: 길이 33"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/short: 길이 27"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/addon: 길이 24"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/main: 길이 99"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/short: 길이 39"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm: desc"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/dm: subject"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/main: 길이 43"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/short: 길이 21"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/addon: 길이 44"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/main: 길이 47"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/short: 길이 26"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/addon: 길이 48"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/main: 길이 101"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/short: 길이 29"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao: desc"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/kakao: subject"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel email greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel email hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel sms greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel sms hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel call greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel call hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel dm greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: channel dm hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 데이터 일관성"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: FAQ 5개 이상"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 상황별 주의사항 카드 = 상황 수"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 면책 문구"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 법령 안내 포함"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 빌더 DOM"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 입력 autocomplete off"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: kind builder"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 톤 3단계 라벨"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 채널 4종"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 상황 5개 (≥5)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 상황 id 중복 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/main: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/short: 길이 32"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/addon: 길이 60"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/main: 길이 49"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/short: 길이 24"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/addon: 길이 39"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/main: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/short: 길이 30"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/addon: 길이 38"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting: desc"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/meeting: subject"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/main: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/short: 길이 31"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/addon: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/main: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/short: 길이 25"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/main: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/short: 길이 30"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/addon: 길이 37"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule: desc"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/schedule: subject"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/main: 길이 64"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/short: 길이 33"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/addon: 길이 66"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/main: 길이 67"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/short: 길이 29"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/addon: 길이 60"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/main: 길이 73"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/short: 길이 38"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/addon: 길이 48"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price: desc"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/price: subject"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/main: 길이 58"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/short: 길이 26"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/main: 길이 62"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/short: 길이 28"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/addon: 길이 48"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/main: 길이 71"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/short: 길이 44"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/addon: 길이 45"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline: desc"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/deadline: subject"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/main: 길이 65"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/short: 길이 29"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/addon: 길이 70"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/main: 길이 63"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/short: 길이 25"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/addon: 길이 55"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/main: 길이 84"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/short: 길이 48"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/addon: 길이 43"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra: desc"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/extra: subject"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel email greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel email hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel sms greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel sms hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel call greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel call hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel dm greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: channel dm hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 데이터 일관성"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: FAQ 5개 이상"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 상황별 주의사항 카드 = 상황 수"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 면책 문구"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 법령 안내 포함"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 빌더 DOM"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 입력 autocomplete off"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: kind builder"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 톤 3단계 라벨"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 채널 4종"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 상황 5개 (≥5)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 상황 id 중복 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/main: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/short: 길이 34"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/addon: 길이 36"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/main: 길이 32"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/short: 길이 22"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/addon: 길이 22"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/main: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/short: 길이 31"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/addon: 길이 30"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite: desc"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/invite: subject"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/main: 길이 43"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/short: 길이 20"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/addon: 길이 44"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/main: 길이 37"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/short: 길이 15"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/addon: 길이 19"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/main: 길이 51"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/short: 길이 28"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/addon: 길이 35"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor: desc"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/favor: subject"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/main: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/short: 길이 24"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/addon: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/main: 길이 48"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/short: 길이 18"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/addon: 길이 39"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/main: 길이 53"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/short: 길이 28"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/addon: 길이 35"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money: desc"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/money: subject"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/main: 길이 44"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/short: 길이 23"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/addon: 길이 37"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/main: 길이 31"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/short: 길이 19"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/addon: 길이 34"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/main: 길이 52"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/short: 길이 25"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/addon: 길이 33"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales: desc"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/sales: subject"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/main: 길이 57"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/short: 길이 27"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/addon: 길이 41"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/polite: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/main: 길이 43"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/short: 길이 26"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/addon: 길이 38"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/firm: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/main: 길이 70"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/main: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/main: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/short: 길이 38"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/short: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/short: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/addon: 길이 26"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/addon: 중괄호 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal/addon: 이중 공백 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal: main≠short"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match/formal: addon 별도 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match: tips ≥3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match: checklist ≥4"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match: desc"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/match: subject"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel email greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel email hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel sms greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel sms hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel call greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel call hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel dm greet 2종"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: channel dm hint/label"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 데이터 일관성"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: FAQ 5개 이상"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 상황별 주의사항 카드 = 상황 수"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 면책 문구"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 법령 안내 포함"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 빌더 DOM"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 입력 autocomplete off"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 개인정보"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 서버로 전송되지 않"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 쿠키"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 면책"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: 이용 안내"
+  },
+  {
+   "ok": true,
+   "msg": "privacy: Google AdSense"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 조합 216개 = 6×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 216개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: svc 이름 문장에 반영(['email', 'sms', 'call', 'dm'])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: me 서명 반영(email/sms/dm)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 통화 스크립트에는 서명 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: detail 반영"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 이메일 제목에 svc"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 조합 216개 = 6×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 216개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 입력 없으면 '결제 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 입력 없으면 '수신 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 입력 없으면 '관련 내용:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 입력 없으면 '관련 일정:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 기본 이메일 제목 태그"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 조합 216개 = 6×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 216개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: detail만 입력해도 반영"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: me 없으면 서명 기본값"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/filled: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/minimal: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/detail_only: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund: 공식·서면 문장 격식 확인"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: svc 이름 문장에 반영(['email', 'sms'])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: me 서명 반영(email/sms/dm)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 통화 스크립트에는 서명 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: detail 반영"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 이메일 제목에 svc"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 입력 없으면 '결제 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 입력 없으면 '수신 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 입력 없으면 '관련 내용:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 입력 없으면 '관련 일정:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 기본 이메일 제목 태그"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: detail만 입력해도 반영"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: me 없으면 서명 기본값"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/filled: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/minimal: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/detail_only: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 공식·서면 문장 격식 확인"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: svc 이름 문장에 반영(['email', 'sms', 'call', 'dm'])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: me 서명 반영(email/sms/dm)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 통화 스크립트에는 서명 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: detail 반영"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 이메일 제목에 svc"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 입력 없으면 '결제 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 입력 없으면 '수신 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 입력 없으면 '관련 내용:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 입력 없으면 '관련 일정:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 기본 이메일 제목 태그"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: detail만 입력해도 반영"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: me 없으면 서명 기본값"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/filled: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/minimal: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/detail_only: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 공식·서면 문장 격식 확인"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: svc 이름 문장에 반영(['email', 'sms', 'call', 'dm'])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: me 서명 반영(email/sms/dm)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 통화 스크립트에는 서명 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: detail 반영"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 이메일 제목에 svc"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 입력 없으면 '결제 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 입력 없으면 '수신 내역:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 입력 없으면 '관련 내용:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 입력 없으면 '관련 일정:' 문장 없음"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 기본 이메일 제목 태그"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 조합 180개 = 5×3×4×3"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 180개 문장 형식 정상 (bad=0 [])"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: detail만 입력해도 반영"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: me 없으면 서명 기본값"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/filled: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/minimal: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 한 조합 안 3안 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 톤 3종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/detail_only: 채널 4종 문장 서로 다름 (dup=0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 공식·서면 문장 격식 확인"
+  },
+  {
+   "ok": true,
+   "msg": "전체 상황 21개"
+  }
+ ]
+}

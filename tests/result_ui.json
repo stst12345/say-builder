@@ -1,0 +1,751 @@
+{
+ "pass": 186,
+ "fail": 0,
+ "fails": [],
+ "checks": [
+  {
+   "ok": true,
+   "msg": "home/desktop: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "home/desktop: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "home/desktop: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "home/desktop: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "home/desktop: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "home/desktop: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "home/desktop: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "home/mobile: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 상황 칩 6개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/desktop: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 상황 칩 6개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "subscription-refund/mobile: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 상황 칩 5개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/desktop: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 상황 칩 5개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal/mobile: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 상황 칩 5개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/desktop: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 상황 칩 5개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule/mobile: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 상황 칩 5개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/desktop: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 광고 슬롯 3개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 기본 3안 렌더"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 상황 칩 5개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 톤 칩 3개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 채널 칩 4개"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite/mobile: 체크리스트 항목"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/desktop: 광고 슬롯 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: h1 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: 가로 넘침 없음 (0)"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: 상단 메뉴 4개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: hub 링크 1개"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: 개인정보 링크"
+  },
+  {
+   "ok": true,
+   "msg": "privacy/mobile: 광고 슬롯 1개"
+  },
+  {
+   "ok": true,
+   "msg": "기본 상황 = 무료체험"
+  },
+  {
+   "ok": true,
+   "msg": "결과 수 라벨 3안"
+  },
+  {
+   "ok": true,
+   "msg": "3안 이름 ['기본', '짧게', '한 번 더 확인']"
+  },
+  {
+   "ok": true,
+   "msg": "단호하게 톤 반영"
+  },
+  {
+   "ok": true,
+   "msg": "톤 칩 활성"
+  },
+  {
+   "ok": true,
+   "msg": "공식·서면 + 7일 환불 문장"
+  },
+  {
+   "ok": true,
+   "msg": "상황 설명 갱신"
+  },
+  {
+   "ok": true,
+   "msg": "톤 설명 표시"
+  },
+  {
+   "ok": true,
+   "msg": "이메일: 제목 3개 (3)"
+  },
+  {
+   "ok": true,
+   "msg": "이메일: 글자 수 표시에 제목 포함"
+  },
+  {
+   "ok": true,
+   "msg": "문자·카톡: 제목 없음"
+  },
+  {
+   "ok": true,
+   "msg": "문자 채널 힌트"
+  },
+  {
+   "ok": true,
+   "msg": "고객센터 채널 힌트"
+  },
+  {
+   "ok": true,
+   "msg": "DM 채널 힌트"
+  },
+  {
+   "ok": true,
+   "msg": "서비스 이름 실시간 반영"
+  },
+  {
+   "ok": true,
+   "msg": "결제 내역 실시간 반영"
+  },
+  {
+   "ok": true,
+   "msg": "내 이름 서명 반영"
+  },
+  {
+   "ok": true,
+   "msg": "이메일 제목 반영: [넷플릭스] 청약철회(결제 취소·환불) 요청"
+  },
+  {
+   "ok": true,
+   "msg": "글자 수 일치 (제목 24자 · 본문 197자 vs 197)"
+  },
+  {
+   "ok": true,
+   "msg": "본문 복사 = 클립보드"
+  },
+  {
+   "ok": true,
+   "msg": "복사 토스트 표시"
+  },
+  {
+   "ok": true,
+   "msg": "복사 버튼 피드백"
+  },
+  {
+   "ok": true,
+   "msg": "제목 별도 복사 = 클립보드"
+  },
+  {
+   "ok": true,
+   "msg": "제목 복사 토스트"
+  },
+  {
+   "ok": true,
+   "msg": "7일 환불 체크리스트 5개 (5)"
+  },
+  {
+   "ok": true,
+   "msg": "체크 시 완료 표시"
+  },
+  {
+   "ok": true,
+   "msg": "해제 시 완료 표시 해제"
+  },
+  {
+   "ok": true,
+   "msg": "초기화: 입력값 비움"
+  },
+  {
+   "ok": true,
+   "msg": "초기화: 첫 상황"
+  },
+  {
+   "ok": true,
+   "msg": "초기화: 정중하게"
+  },
+  {
+   "ok": true,
+   "msg": "빌더 상호작용 JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "?s= 딥링크로 상황 선택"
+  },
+  {
+   "ok": true,
+   "msg": "딥링크 상황 문장"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 첫 상황 '광고 문자'"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 첫 문장에 '광고성 문자'"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 상황 전환 시 문장 변경"
+  },
+  {
+   "ok": true,
+   "msg": "spam-refusal: 톤 3종 서로 다른 문장"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 첫 상황 '미팅·방문 요청'"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 첫 문장에 '미팅'"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 상황 전환 시 문장 변경"
+  },
+  {
+   "ok": true,
+   "msg": "work-schedule: 톤 3종 서로 다른 문장"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 첫 상황 '모임·약속 초대'"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 첫 문장에 '초대해 줘서'"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 상황 전환 시 문장 변경"
+  },
+  {
+   "ok": true,
+   "msg": "personal-polite: 톤 3종 서로 다른 문장"
+  },
+  {
+   "ok": true,
+   "msg": "홈 카테고리 카드 4개"
+  },
+  {
+   "ok": true,
+   "msg": "홈 빠른 문장 12개"
+  },
+  {
+   "ok": true,
+   "msg": "홈 빠른 문장 복사 = 클립보드"
+  },
+  {
+   "ok": true,
+   "msg": "홈 복사 토스트"
+  },
+  {
+   "ok": true,
+   "msg": "검색: 결과 표시"
+  },
+  {
+   "ok": true,
+   "msg": "검색 '환불' 결과 4개 (≥3)"
+  },
+  {
+   "ok": true,
+   "msg": "검색 결과 링크 형식: /cancel/subscription-refund/?s=withdraw-7"
+  },
+  {
+   "ok": true,
+   "msg": "검색 중 빠른 문장 필터 (2개)"
+  },
+  {
+   "ok": true,
+   "msg": "검색: 결과 없음 안내"
+  },
+  {
+   "ok": true,
+   "msg": "검색 비우면 전체 복원"
+  },
+  {
+   "ok": true,
+   "msg": "검색 '단가': 관련 상황 노출"
+  },
+  {
+   "ok": true,
+   "msg": "FAQ 기본 닫힘"
+  },
+  {
+   "ok": true,
+   "msg": "FAQ 클릭 시 열림"
+  },
+  {
+   "ok": true,
+   "msg": "홈 JS 오류 없음 []"
+  },
+  {
+   "ok": true,
+   "msg": "개인정보 본문 핵심 문구"
+  },
+  {
+   "ok": true,
+   "msg": "문의 메일 링크"
+  },
+  {
+   "ok": true,
+   "msg": "홈으로 링크"
+  }
+ ]
+}
